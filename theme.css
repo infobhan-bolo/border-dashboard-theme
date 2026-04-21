@@ -4362,32 +4362,32 @@ body.theme-dark {
 .theme-dark .inline-title,
 .theme-dark .markdown-rendered h1,
 .theme-dark .HyperMD-header-1 {
-    font-size: 1.7em !important;
+    font-size: 1.4em !important;
 }
 
 .theme-dark .markdown-rendered h2,
 .theme-dark .HyperMD-header-2 {
-    font-size: 1.4em !important;
+    font-size: 1.18em !important;
 }
 
 .theme-dark .markdown-rendered h3,
 .theme-dark .HyperMD-header-3 {
-    font-size: 1.18em !important;
+    font-size: 1.01em !important;
 }
 
 .theme-dark .markdown-rendered h4,
 .theme-dark .HyperMD-header-4 {
-    font-size: 1.01em !important;
+    font-size: 0.9em !important;
 }
 
 .theme-dark .markdown-rendered h5,
 .theme-dark .HyperMD-header-5 {
-    font-size: 0.9em !important;
+    font-size: 0.82em !important;
 }
 
 .theme-dark .markdown-rendered h6,
 .theme-dark .HyperMD-header-6 {
-    font-size: 0.82em !important;
+    font-size: 0.76em !important;
 }
 
 @-webkit-keyframes scale-up {
